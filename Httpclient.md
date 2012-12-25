@@ -1,6 +1,8 @@
 You can make a HttpClient like this.
 
-> var http = new HttpClient();
+'''csharp
+var http = new HttpClient();
+'''
 
 The empty constructor means that you will have to provide a url for each and every call (Get, Post, ...)
 
