@@ -89,3 +89,5 @@ foreach(var t in trees.DynamicBody)
 ```
 
 You can also [stream the response](StreamResponse).
+
+Or you can [get a file](GetFile).
