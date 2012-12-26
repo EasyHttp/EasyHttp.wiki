@@ -1,3 +1,7 @@
+According to [W3](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html) the Get method does the following.
+
+> The GET method means retrieve whatever information (in the form of an entity) is identified by the Request-URI. If the Request-URI refers to a data-producing process, it is the produced data which shall be returned as the entity in the response and not the source text of the process, unless that text happens to be the output of the process.
+
 There are several ways you can do a Get with Easyhttp. In all the below examples we assume there is a service on the other side which returns objects of the type tree with an Id property and a Genus property.
 
 The url /trees?Id=1 will give us a single tree object which we can get like this.
