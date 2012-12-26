@@ -46,3 +46,5 @@ http.Put("url", tree, HttpContentTypes.ApplicationJson);
 ```
 
 You can choose the contenttype.
+
+You can also upload a file with the [PutFile](PutFile) method.
