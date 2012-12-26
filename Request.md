@@ -6,15 +6,15 @@ The accept property lets you set the type of hypermedia you want from the respon
 
 You use it like this.
 
-´´´csharp
+```csharp
 http.Request.Accept = HttpContentTypes.ApplicationJson;
-´´´
+```
 
 or you can also just write.
 
-´´´csharp
+```csharp
 http.Request.Accept = "application/json";
-´´´
+```
 
 This will ask the response to encode it's contents as JSON.
 
