@@ -10,3 +10,4 @@ Welcome to the EasyHttp wiki!
 * [Options](https://github.com/hhariri/EasyHttp/wiki/Options)
 * [Head](https://github.com/hhariri/EasyHttp/wiki/Head)
 * [Delete](https://github.com/hhariri/EasyHttp/wiki/Delete)
+* [HttpStatusCodes](https://github.com/hhariri/EasyHttp/wiki/Httpstatuscode)
