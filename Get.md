@@ -87,3 +87,5 @@ foreach(var t in trees.DynamicBody)
    Console.WriteLine(t.Genus);
 }
 ```
+
+You can also [stream the response](StreamResponse).
