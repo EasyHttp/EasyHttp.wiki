@@ -28,6 +28,18 @@ Console.WriteLine(tree.Genus);
 
 The anonymous object will translate in adding ?Id=1 to the url and then doing the get.
 
+We can also choose to use a dynamic ExpandoObject like this (which will result in the same result as the anonymous object)
+```csharp
+var http = new HttpClient();
+http.Request.Accept = HttpContentTypes.ApplicationJson;
+dynamic parameters = new ExpandoObject();
+parameters.Id = 1;
+var result = http.Get("http://localhost/trees", parameters );
+var tree = result.DynamicBody;
+Console.WriteLine(tree.Id);
+Console.WriteLine(tree.Genus);
+```
+
 Our service might not be able to interpret the named parameters url and only understand segments like this /trees/1.
 
 Then we can instruct the easyhttp request object to make our url like that while still using an anonymous object. Like this.
@@ -73,7 +85,7 @@ Will result in.
 
 http://localhost/trees/test/1
 
-Instead of using Anonymous objects we can of course also use pocos as parameters.
+Instead of using Anonymous objects we can of course also use pocos (ExpandoObjects are also supported) as parameters.
 
 If your service responds with a list of objects than you can read them like this.
 
