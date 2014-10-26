@@ -18,7 +18,7 @@ So this.
 
 ```csharp
 var http = new HttpClient("http://localhost");
-var result = htpp.Get("/trees");
+var result = http.Get("/trees");
 ```
 
 is actually the same as writing.
