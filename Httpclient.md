@@ -25,7 +25,7 @@ is actually the same as writing.
 
 ```csharp
 var http = new HttpClient("http://localhost);
-var result = htpp.Get("http://localhost/trees");
+var result = http.Get("http://localhost/trees");
 ```
 
 The httpclient object contains the [Request](https://github.com/hhariri/EasyHttp/wiki/Request) and [Response](https://github.com/hhariri/EasyHttp/wiki/Response) object. You can set properties on those objects to control the request and response. 
