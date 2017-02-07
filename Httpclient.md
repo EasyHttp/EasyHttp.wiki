@@ -24,7 +24,7 @@ var result = http.Get("/trees");
 is actually the same as writing.
 
 ```csharp
-var http = new HttpClient("http://localhost);
+var http = new HttpClient("http://localhost");
 var result = http.Get("http://localhost/trees");
 ```
 
